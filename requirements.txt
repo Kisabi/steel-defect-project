@@ -11,3 +11,4 @@ opencv-python-headless
 scikit-learn
 jupyterlab
 clean-fid
+matplotlib
